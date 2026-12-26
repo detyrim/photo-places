@@ -59,13 +59,26 @@ This makes a temporary simulator, adds six made-up photos, and checks the list. 
 
 ## Limits
 
-- It has only been tested in the simulator so far. I haven't confirmed that a place is always there when the original is only in iCloud.
+- I've used it on one iPhone, my own, where it listed several thousand photos and videos. The automatic test only runs in the simulator.
+- I haven't checked whether a place is always there when the original is only in iCloud.
 - I haven't measured how long a library of tens of thousands of photos takes.
 - The test covers photos only. Videos, hidden photos and shared albums aren't in it yet.
 - An extra day is read on each side of the dates you pick, so photos taken in another time zone aren't lost.
+
+## How it was made
+
+I set the goal and the rules and checked the results. The code was written by an AI coding agent (Claude Code).
+
+## Related projects
+
+- [day-map](https://github.com/detyrim/day-map) shows one day on a map, on your own computer.
+- [subway-gps-fix](https://github.com/detyrim/subway-gps-fix) redraws subway journeys along the rail line.
+- [daylog-widget](https://github.com/detyrim/daylog-widget) puts your own numbers on the iPhone home screen.
 
 ## Thanks
 
 The idea came from reading [ClayGlobe](https://github.com/haplollc/ClayGlobe) (MIT), which colours in the countries you've visited using the same information.
 
-MIT License
+## Licence
+
+MIT, see [LICENSE](LICENSE).
